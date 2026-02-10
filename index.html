@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>𝕁𝕐 Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Noto Sans TC", sans-serif;
+    background:#d9e8fe;
+    color:#444;
+}
+
+/* 導覽列 */
+nav{
+    background:#ffffffcc;
+    backdrop-filter: blur(8px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+}
+
+nav .logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#444;
+}
+
+nav ul li a:hover{
+    color:#ffb6c1;
+}
+
+/* 首頁區 */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:18px;
+    opacity:0.8;
+}
+
+/* 作品區 */
+.works{
+    padding:60px 40px;
+}
+
+.works h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* 自我介紹 */
+.about{
+    background:#d9f2f7;
+    padding:60px 40px;
+    text-align:center;
+}
+
+/* 頁尾 */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#dcecff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 導覽列 -->
+<nav>
+<div class="logo">𝕁𝕐
+</div>
+<ul>
+<li><a href="index.html">首頁</a></li>
+<li><a href="works.html">作品集</a></li>
+<li><a href="about.html">關於我</a></li>
+</ul>
+</nav>
+
+<!-- 首頁 -->
+<section class="hero">
+<p> ☆*.｡.*☆ </p>
+    
+
+<h1>Hi, 我是 𝕁𝕐 </h1>
+<p> - - - - - - - - -</p>
+<p>一個喜歡畫圖跟資訊但還很菜的人類 還請見諒</p>
+<p>電繪 x 設計 x 創作</p>
+<br><br>
+--- ୨୧ ---
+</section>
+
+<!-- 作品預覽 -->
+<section class="works">
+<h2>我的作品</h2>
+
+<div class="grid">
+
+<a href="works.html#clothes">
+<div class="card">
+<img src="ccc.jpg">
+<p>衣服設計</p>
+</div>
+</a>
+
+<a href="works.html#sticker">
+<div class="card">
+<img src="cute.png">
+<p>貼圖設計</p>
+</div>
+</a>
+
+<a href="works.html#game">
+<div class="card">
+<img src="234146.jpg">
+<p>小遊戲</p>
+</div>
+</a>
+
+<a href="works.html#charm">
+<div class="card">
+<img src="star.jpeg">
+<p>   吊飾設計</p>
+</div>
+</a>
+
+<a href="works.html#other">
+<div class="card">
+<img src="other.jpeg">
+<p>   其他創作</p>
+</div>
+</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 𝕁𝕐 Portfolio
+</footer>
+
+</body>
+</html>
